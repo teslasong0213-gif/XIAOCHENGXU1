@@ -1,0 +1,6 @@
+{
+  "name": "刘海扫码集码小程序",
+  "description": "趣玩刘海扫码集卡，生成属于你的早八码、通勤码、周末摆烂码等限时专属身份！",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
